@@ -7,3 +7,4 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(01_vrijednost_i_referenca 01_vrijednost_i_referenca.cpp)
 add_executable(02_udaljenost 02_udaljenost.cpp)
+add_executable(03_preopterecenje 03_preopterecenje.cpp)
