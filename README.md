@@ -1,6 +1,6 @@
 # Sedmica 10: Vježbe iz funkcija
 
-Korak 11 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
+Korak 12 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
 
 ## Dostupni zadaci
 
@@ -18,3 +18,4 @@ Korak 11 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. O
 - **03:** The number of arguments selects the matching overloaded function.
 - **04:** The loop adds squares only when the current number is odd.
 - **05:** The while loop counts each doubling until the value reaches the target.
+- **06:** The function updates both the number and the changed flag through references.

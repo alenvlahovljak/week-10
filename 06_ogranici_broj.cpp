@@ -10,11 +10,14 @@
 
 // Ogranicava broj i javlja je li se vrijednost promijenila.
 void ograniciBroj(int& broj, int najmanji, int najveci, bool& promijenjen) {
-    // TODO: Postavi promijenjen u oba slucaja; po potrebi promijeni broj.
-    (void)broj;
-    (void)najmanji;
-    (void)najveci;
-    (void)promijenjen;
+    promijenjen = false;
+    if (broj < najmanji) {
+        broj = najmanji;
+        promijenjen = true;
+    } else if (broj > najveci) {
+        broj = najveci;
+        promijenjen = true;
+    }
 }
 
 int main() {
