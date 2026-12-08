@@ -1,6 +1,6 @@
 # Sedmica 10: Vježbe iz funkcija
 
-Korak 8 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
+Korak 9 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
 
 ## Dostupni zadaci
 
@@ -8,6 +8,7 @@ Korak 8 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Ot
 - [02_udaljenost.cpp](02_udaljenost.cpp)
 - [03_preopterecenje.cpp](03_preopterecenje.cpp)
 - [04_zbir_neparnih_kvadrata.cpp](04_zbir_neparnih_kvadrata.cpp)
+- [05_udvostrucavanja.cpp](05_udvostrucavanja.cpp)
 
 ## Kratko objašnjenje riješenih zadataka
 
