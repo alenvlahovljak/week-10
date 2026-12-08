@@ -11,16 +11,18 @@
 #include <iostream>
 
 int kvadrat(int broj) {
-    // TODO X: Vrati kvadrat primljenog broja.
-    (void)broj;
-    return -1;
+    return broj * broj;
 }
 
 // Za 0 <= n <= 100 sabira kvadrate neparnih brojeva od 1 do n.
 int zbirNeparnihKvadrata(int n) {
-    // TODO: U for petlji provjeri je li broj neparan, pa pozovi kvadrat.
-    (void)n;
-    return -1; // Privremena vrijednost: zamijeni je svojim rjesenjem.
+    int zbir = 0;
+    for (int broj = 1; broj <= n; ++broj) {
+        if (broj % 2 != 0) {
+            zbir += kvadrat(broj);
+        }
+    }
+    return zbir;
 }
 
 int main() {

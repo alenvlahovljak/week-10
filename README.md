@@ -1,6 +1,6 @@
 # Sedmica 10: Vježbe iz funkcija
 
-Korak 7 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
+Korak 8 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
 
 ## Dostupni zadaci
 
@@ -14,3 +14,4 @@ Korak 7 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Ot
 - **01:** A value parameter changes only its copy; an int& parameter changes the original.
 - **02:** Compare the two arguments, then subtract the smaller from the larger.
 - **03:** The number of arguments selects the matching overloaded function.
+- **04:** The loop adds squares only when the current number is odd.
