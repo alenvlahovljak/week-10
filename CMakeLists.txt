@@ -6,3 +6,4 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(01_vrijednost_i_referenca 01_vrijednost_i_referenca.cpp)
+add_executable(02_udaljenost 02_udaljenost.cpp)
