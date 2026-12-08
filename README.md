@@ -1,6 +1,6 @@
 # Sedmica 10: Vježbe iz funkcija
 
-Korak 3 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
+Korak 4 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Otvorite folder kao CMake projekt; izaberite numerisani cilj.
 
 ## Dostupni zadaci
 
@@ -10,3 +10,4 @@ Korak 3 od 16. Svaki zadatak ima početni korak i naredni korak s rješenjem. Ot
 ## Kratko objašnjenje riješenih zadataka
 
 - **01:** A value parameter changes only its copy; an int& parameter changes the original.
+- **02:** Compare the two arguments, then subtract the smaller from the larger.

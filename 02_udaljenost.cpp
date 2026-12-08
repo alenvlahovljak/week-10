@@ -9,10 +9,10 @@
 
 // Vraca nenegativnu razliku dva broja iz intervala [-1000, 1000].
 int udaljenost(int prvi, int drugi) {
-    // TODO: Pomocu if odredi koji broj je veci i vrati razliku.
-    (void)prvi;
-    (void)drugi;
-    return -1; // Privremena vrijednost: zamijeni je svojim rjesenjem.
+    if (prvi >= drugi) {
+        return prvi - drugi;
+    }
+    return drugi - prvi;
 }
 
 int main() {
