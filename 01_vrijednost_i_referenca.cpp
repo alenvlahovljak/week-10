@@ -11,15 +11,13 @@
 
 // Funkcija prima kopiju i vraca uvecanu vrijednost.
 int dodajTriKopiji(int broj) {
-    // TODO X: Povecaj parametar i vrati rezultat.
-    (void)broj;
-    return -1;
+    broj += 3;
+    return broj;
 }
 
 // Funkcija mijenja originalnu varijablu preko reference.
 void dodajTriOriginalu(int& broj) {
-    // TODO X: Povecaj originalni broj za tri.
-    (void)broj;
+    broj += 3;
 }
 
 int main() {
