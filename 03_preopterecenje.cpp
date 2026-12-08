@@ -10,17 +10,12 @@
 
 // Pretvara cijele sate u minute.
 int trajanjeUMinutama(int sati) {
-    // TODO X: Pretvori cijele sate u minute.
-    (void)sati;
-    return -1;
+    return sati * 60;
 }
 
 // Isti naziv, ali dva parametra: sati i dodatne minute.
 int trajanjeUMinutama(int sati, int minute) {
-    // TODO: Vrati ukupno trajanje u minutama.
-    (void)sati;
-    (void)minute;
-    return -1;
+    return sati * 60 + minute;
 }
 
 int main() {
