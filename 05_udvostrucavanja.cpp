@@ -9,9 +9,13 @@
 
 // Broji udvostrucavanja od 1 do prve vrijednosti koja je >= cilj.
 int brojUdvostrucavanja(int cilj) {
-    // TODO: Pomocu while udvostrucavaj vrijednost i broji korake.
-    (void)cilj;
-    return -1; // Privremena vrijednost: zamijeni je svojim rjesenjem.
+    int vrijednost = 1;
+    int koraci = 0;
+    while (vrijednost < cilj) {
+        vrijednost *= 2;
+        ++koraci;
+    }
+    return koraci;
 }
 
 int main() {
